@@ -1,0 +1,1038 @@
+{
+  "meta": {
+    "brand": "株式会社ジェネシス",
+    "grade_profile": "Genesis Warm-Neutral Editorial v1.0",
+    "palette": {
+      "base": "#F7F5F0",
+      "card": "#FFFFFF",
+      "ink": "#1E1D1B",
+      "muted": "#6E6A63",
+      "surface": "#EAE5DC",
+      "border": "#DDD7CC",
+      "accent": "#9A7B4F"
+    }
+  },
+  "logo": {
+    "mark": "assets/logo/logo-mark.svg",
+    "mark_light": "assets/logo/logo-mark-light.svg",
+    "horizontal_dark": "assets/logo/logo-horizontal-dark.svg",
+    "horizontal_light": "assets/logo/logo-horizontal-light.svg",
+    "horizontal_brass": "assets/logo/logo-horizontal-brass.svg",
+    "stacked_dark": "assets/logo/logo-stacked-dark.svg",
+    "stacked_light": "assets/logo/logo-stacked-light.svg",
+    "favicon_svg": "assets/logo/favicon.svg",
+    "favicon_ico": "assets/logo/favicon.ico",
+    "apple_touch_icon": "assets/logo/apple-touch-icon.png",
+    "ogp_default": "assets/logo/ogp-default.jpg"
+  },
+  "hero": [
+    {
+      "id": "hero-01",
+      "pc_webp": "assets/images/hero/hero-01-pc.webp",
+      "pc_jpg": "assets/images/hero/hero-01-pc.jpg",
+      "sp_webp": "assets/images/hero/hero-01-sp.webp",
+      "sp_jpg": "assets/images/hero/hero-01-sp.jpg",
+      "webp": "assets/images/hero/hero-01-pc.webp",
+      "jpg": "assets/images/hero/hero-01-pc.jpg",
+      "width": 1600,
+      "height": 1000,
+      "sp_width": 900,
+      "sp_height": 1200,
+      "case_id": "case-02",
+      "caption": "中庭の光とモルタル土間がつなぐ、吉祥寺基準の住まい",
+      "alt": "中庭のモミジを望むモルタル土間ダイニングとウォールナット造作キッチン（株式会社ジェネシス施工事例）"
+    },
+    {
+      "id": "hero-02",
+      "pc_webp": "assets/images/hero/hero-02-pc.webp",
+      "pc_jpg": "assets/images/hero/hero-02-pc.jpg",
+      "sp_webp": "assets/images/hero/hero-02-sp.webp",
+      "sp_jpg": "assets/images/hero/hero-02-sp.jpg",
+      "webp": "assets/images/hero/hero-02-pc.webp",
+      "jpg": "assets/images/hero/hero-02-pc.jpg",
+      "width": 1600,
+      "height": 1000,
+      "sp_width": 900,
+      "sp_height": 1200,
+      "case_id": "case-01",
+      "caption": "練馬区 M様邸｜LIXILメンバーズコンテスト2025 グッドリビング賞",
+      "alt": "夕景のブルーアワーに中庭植栽の影が軒天へ広がる囲う家（練馬区 M様邸）"
+    },
+    {
+      "id": "hero-03",
+      "pc_webp": "assets/images/hero/hero-03-pc.webp",
+      "pc_jpg": "assets/images/hero/hero-03-pc.jpg",
+      "sp_webp": "assets/images/hero/hero-03-sp.webp",
+      "sp_jpg": "assets/images/hero/hero-03-sp.jpg",
+      "webp": "assets/images/hero/hero-03-pc.webp",
+      "jpg": "assets/images/hero/hero-03-pc.jpg",
+      "width": 1600,
+      "height": 1000,
+      "sp_width": 900,
+      "sp_height": 1200,
+      "case_id": "case-02",
+      "caption": "世田谷区 M様邸｜LIXILメンバーズコンテスト2024 ベスト空間デザイン賞",
+      "alt": "板張り天井と黒フレーム大開口から庭の緑を望むリビング（世田谷区 M様邸）"
+    },
+    {
+      "id": "hero-04",
+      "pc_webp": "assets/images/hero/hero-04-pc.webp",
+      "pc_jpg": "assets/images/hero/hero-04-pc.jpg",
+      "sp_webp": "assets/images/hero/hero-04-sp.webp",
+      "sp_jpg": "assets/images/hero/hero-04-sp.jpg",
+      "webp": "assets/images/hero/hero-04-pc.webp",
+      "jpg": "assets/images/hero/hero-04-pc.jpg",
+      "width": 1600,
+      "height": 1000,
+      "sp_width": 900,
+      "sp_height": 1200,
+      "case_id": "case-04",
+      "caption": "杉並区 Y様邸｜オーダー家具と無垢の質感が調和する大空間LDK",
+      "alt": "建築と一体に設計したオーダー壁面収納とウォールナット無垢床が広がる大空間LDK（杉並区 Y様邸）"
+    },
+    {
+      "id": "hero-05",
+      "pc_webp": "assets/images/hero/hero-05-pc.webp",
+      "pc_jpg": "assets/images/hero/hero-05-pc.jpg",
+      "sp_webp": "assets/images/hero/hero-05-sp.webp",
+      "sp_jpg": "assets/images/hero/hero-05-sp.jpg",
+      "webp": "assets/images/hero/hero-05-pc.webp",
+      "jpg": "assets/images/hero/hero-05-pc.jpg",
+      "width": 1600,
+      "height": 1000,
+      "sp_width": 900,
+      "sp_height": 1200,
+      "case_id": "case-09",
+      "caption": "練馬区 H様邸｜夕景のブルーアワーに温かな灯りが浮かぶビルトインガレージの家",
+      "alt": "ブルーアワーの夕景に建築照明が浮かぶ白いガレージハウスの外観（練馬区 H様邸）"
+    }
+  ],
+  "sections": {
+    "concept": {
+      "key": "concept",
+      "webp": "assets/images/sections/concept.webp",
+      "jpg": "assets/images/sections/concept.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "中庭の緑を切り取るオーク無垢材の片持ち階段と真鍮ペンダント（練馬区 M様邸）",
+      "caption": "中庭の緑を切り取るオーク無垢材の片持ち階段と真鍮ペンダント（練馬区 M様邸）"
+    },
+    "performance": {
+      "key": "performance",
+      "webp": "assets/images/sections/performance.webp",
+      "jpg": "assets/images/sections/performance.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "吹き抜け高窓と鉄骨階段が構造美と高断熱・採光を両立する大空間（多摩市 T様邸）",
+      "caption": "吹き抜け高窓と鉄骨階段が構造美と高断熱・採光を両立する大空間（多摩市 T様邸）"
+    },
+    "land": {
+      "key": "land",
+      "webp": "assets/images/sections/land.webp",
+      "jpg": "assets/images/sections/land.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "温かな木目軒天と植栽が街並みに調和する東京の都市型アプローチ外観（杉並区 Y様邸）",
+      "caption": "温かな木目軒天と植栽が街並みに調和する東京の都市型アプローチ外観（杉並区 Y様邸）"
+    },
+    "events-ob": {
+      "key": "events-ob",
+      "webp": "assets/images/sections/events-ob.webp",
+      "jpg": "assets/images/sections/events-ob.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "暮らしの温もりをそのまま体感できるOB様宅訪問会の造作木製キッチンとダイニング",
+      "caption": "暮らしの温もりをそのまま体感できるOB様宅訪問会の造作木製キッチンとダイニング"
+    },
+    "events_ob": {
+      "key": "events-ob",
+      "webp": "assets/images/sections/events-ob.webp",
+      "jpg": "assets/images/sections/events-ob.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "暮らしの温もりをそのまま体感できるOB様宅訪問会の造作木製キッチンとダイニング",
+      "caption": "暮らしの温もりをそのまま体感できるOB様宅訪問会の造作木製キッチンとダイニング"
+    },
+    "events-consult": {
+      "key": "events-consult",
+      "webp": "assets/images/sections/events-consult.webp",
+      "jpg": "assets/images/sections/events-consult.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "建築家・専任スタッフと理想の暮らしを語り合う温かな照明とダイニングのイメージ",
+      "caption": "建築家・専任スタッフと理想の暮らしを語り合う温かな照明とダイニングのイメージ"
+    },
+    "events_consult": {
+      "key": "events-consult",
+      "webp": "assets/images/sections/events-consult.webp",
+      "jpg": "assets/images/sections/events-consult.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "建築家・専任スタッフと理想の暮らしを語り合う温かな照明とダイニングのイメージ",
+      "caption": "建築家・専任スタッフと理想の暮らしを語り合う温かな照明とダイニングのイメージ"
+    },
+    "events-land": {
+      "key": "events-land",
+      "webp": "assets/images/sections/events-land.webp",
+      "jpg": "assets/images/sections/events-land.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "東京の街並みに端正に佇む片流れ屋根の住まいと植栽計画（世田谷区 M様邸）",
+      "caption": "東京の街並みに端正に佇む片流れ屋根の住まいと植栽計画（世田谷区 M様邸）"
+    },
+    "events_land": {
+      "key": "events-land",
+      "webp": "assets/images/sections/events-land.webp",
+      "jpg": "assets/images/sections/events-land.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "東京の街並みに端正に佇む片流れ屋根の住まいと植栽計画（世田谷区 M様邸）",
+      "caption": "東京の街並みに端正に佇む片流れ屋根の住まいと植栽計画（世田谷区 M様邸）"
+    },
+    "events-online": {
+      "key": "events-online",
+      "webp": "assets/images/sections/events-online.webp",
+      "jpg": "assets/images/sections/events-online.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "ご自宅から気軽に参加できるオンライン個別相談会の温もりある丸テーブルダイニング",
+      "caption": "ご自宅から気軽に参加できるオンライン個別相談会の温もりある丸テーブルダイニング"
+    },
+    "events_online": {
+      "key": "events-online",
+      "webp": "assets/images/sections/events-online.webp",
+      "jpg": "assets/images/sections/events-online.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "ご自宅から気軽に参加できるオンライン個別相談会の温もりある丸テーブルダイニング",
+      "caption": "ご自宅から気軽に参加できるオンライン個別相談会の温もりある丸テーブルダイニング"
+    },
+    "studio": {
+      "key": "studio",
+      "webp": "assets/images/sections/studio.webp",
+      "jpg": "assets/images/sections/studio.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "自然光あふれる無垢オークテーブルと上質な空間で対話する吉祥寺スタジオ相談イメージ",
+      "caption": "自然光あふれる無垢オークテーブルと上質な空間で対話する吉祥寺スタジオ相談イメージ"
+    }
+  },
+  "works": {
+    "case-01": {
+      "id": "case-01",
+      "title": "プライバシーと開放性を両立した明るく囲う家",
+      "cover": {
+        "webp": "assets/images/works/case-01/cover.webp",
+        "jpg": "assets/images/works/case-01/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "夕景の中庭植栽をアップライトで照らし、室内の温かな光がこぼれる囲う家（練馬区 M様邸）",
+        "caption": "夕景の中庭植栽をアップライトで照らし、室内の温かな光がこぼれる囲う家（練馬区 M様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-01-01",
+          "webp": "assets/images/works/case-01/01.webp",
+          "jpg": "assets/images/works/case-01/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "ブルーアワーの中庭と軒天に映る木漏れ日の陰影",
+          "caption": "ブルーアワーの中庭と軒天に映る木漏れ日の陰影"
+        },
+        {
+          "id": "case-01-02",
+          "webp": "assets/images/works/case-01/02.webp",
+          "jpg": "assets/images/works/case-01/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "中庭の緑を切り取るオーク無垢材の片持ち階段と真鍮ペンダント",
+          "caption": "中庭の緑を切り取るオーク無垢材の片持ち階段と真鍮ペンダント"
+        },
+        {
+          "id": "case-01-03",
+          "webp": "assets/images/works/case-01/03.webp",
+          "jpg": "assets/images/works/case-01/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "無垢材キャビネットとステンレスレンジフードが美しく収まる造作キッチン",
+          "caption": "無垢材キャビネットとステンレスレンジフードが美しく収まる造作キッチン"
+        },
+        {
+          "id": "case-01-04",
+          "webp": "assets/images/works/case-01/04.webp",
+          "jpg": "assets/images/works/case-01/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "2階リビングからも緑を望める土間仕上げの明るい中庭",
+          "caption": "2階リビングからも緑を望める土間仕上げの明るい中庭"
+        },
+        {
+          "id": "case-01-05",
+          "webp": "assets/images/works/case-01/05.webp",
+          "jpg": "assets/images/works/case-01/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "造作の食器棚と木の温もりが心地よいキッチンワークスペース",
+          "caption": "造作の食器棚と木の温もりが心地よいキッチンワークスペース"
+        },
+        {
+          "id": "case-01-06",
+          "webp": "assets/images/works/case-01/06.webp",
+          "jpg": "assets/images/works/case-01/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "室内にやわらかな光と気配を届ける木製室内窓のディテール",
+          "caption": "室内にやわらかな光と気配を届ける木製室内窓のディテール"
+        }
+      ]
+    },
+    "case-02": {
+      "id": "case-02",
+      "title": "こだわりの外観デザインと庭のある暮らしの家",
+      "cover": {
+        "webp": "assets/images/works/case-02/cover.webp",
+        "jpg": "assets/images/works/case-02/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "板張り天井と大開口サッシから庭の緑を望むリビング（世田谷区 M様邸）",
+        "caption": "板張り天井と大開口サッシから庭の緑を望むリビング（世田谷区 M様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-02-01",
+          "webp": "assets/images/works/case-02/01.webp",
+          "jpg": "assets/images/works/case-02/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "木の天井と黒フレーム大開口が庭と一体につながるリビング",
+          "caption": "木の天井と黒フレーム大開口が庭と一体につながるリビング"
+        },
+        {
+          "id": "case-02-02",
+          "webp": "assets/images/works/case-02/02.webp",
+          "jpg": "assets/images/works/case-02/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "陰影が美しいガルバリウムと左官の洗練された片流れ外観",
+          "caption": "陰影が美しいガルバリウムと左官の洗練された片流れ外観"
+        },
+        {
+          "id": "case-02-03",
+          "webp": "assets/images/works/case-02/03.webp",
+          "jpg": "assets/images/works/case-02/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "マットブラックのキッチンと鉄骨階段が空間を引き締めるLDK",
+          "caption": "マットブラックのキッチンと鉄骨階段が空間を引き締めるLDK"
+        },
+        {
+          "id": "case-02-04",
+          "webp": "assets/images/works/case-02/04.webp",
+          "jpg": "assets/images/works/case-02/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "家族がゆったり寛ぐリビングからダイニングへの心地よい抜け感",
+          "caption": "家族がゆったり寛ぐリビングからダイニングへの心地よい抜け感"
+        },
+        {
+          "id": "case-02-05",
+          "webp": "assets/images/works/case-02/05.webp",
+          "jpg": "assets/images/works/case-02/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "裸電球ペンダントが温かく照らす造作ダイニング＆キッチン",
+          "caption": "裸電球ペンダントが温かく照らす造作ダイニング＆キッチン"
+        },
+        {
+          "id": "case-02-06",
+          "webp": "assets/images/works/case-02/06.webp",
+          "jpg": "assets/images/works/case-02/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "木製カウンターと自然光が心地よいオリジナル造作洗面台",
+          "caption": "木製カウンターと自然光が心地よいオリジナル造作洗面台"
+        }
+      ]
+    },
+    "case-03": {
+      "id": "case-03",
+      "title": "全面ガルバリウム鋼板で仕上げた勾配天井のある住まい",
+      "cover": {
+        "webp": "assets/images/works/case-03/cover.webp",
+        "jpg": "assets/images/works/case-03/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "伸びやかな勾配天井と黒の造作キッチンが映えるダイニング（武蔵野市 A様邸）",
+        "caption": "伸びやかな勾配天井と黒の造作キッチンが映えるダイニング（武蔵野市 A様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-03-01",
+          "webp": "assets/images/works/case-03/01.webp",
+          "jpg": "assets/images/works/case-03/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "高い勾配天井から自然光が降り注ぐ開放的なダイニング",
+          "caption": "高い勾配天井から自然光が降り注ぐ開放的なダイニング"
+        },
+        {
+          "id": "case-03-02",
+          "webp": "assets/images/works/case-03/02.webp",
+          "jpg": "assets/images/works/case-03/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "シーリングファンと大開口バルコニーを備えた明るい2階リビング",
+          "caption": "シーリングファンと大開口バルコニーを備えた明るい2階リビング"
+        },
+        {
+          "id": "case-03-03",
+          "webp": "assets/images/works/case-03/03.webp",
+          "jpg": "assets/images/works/case-03/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "空間の主役となる彫刻的なマットブラックのアイランドキッチン",
+          "caption": "空間の主役となる彫刻的なマットブラックのアイランドキッチン"
+        },
+        {
+          "id": "case-03-04",
+          "webp": "assets/images/works/case-03/04.webp",
+          "jpg": "assets/images/works/case-03/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "落ち着いたグレーの壁と間接照明で迎えるモダンな玄関ホール",
+          "caption": "落ち着いたグレーの壁と間接照明で迎えるモダンな玄関ホール"
+        },
+        {
+          "id": "case-03-05",
+          "webp": "assets/images/works/case-03/05.webp",
+          "jpg": "assets/images/works/case-03/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "グランドピアノが美しく収まる落ち着いた音楽室スペース",
+          "caption": "グランドピアノが美しく収まる落ち着いた音楽室スペース"
+        },
+        {
+          "id": "case-03-06",
+          "webp": "assets/images/works/case-03/06.webp",
+          "jpg": "assets/images/works/case-03/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "高窓からの光が壁面をなぞる黒踏板の端正な階段空間",
+          "caption": "高窓からの光が壁面をなぞる黒踏板の端正な階段空間"
+        }
+      ]
+    },
+    "case-04": {
+      "id": "case-04",
+      "title": "オーダー家具が目を惹く人が集まる家",
+      "cover": {
+        "webp": "assets/images/works/case-04/cover.webp",
+        "jpg": "assets/images/works/case-04/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "幾何学的なオーダー壁面収納と無垢床が調和する大空間LDK（杉並区 Y様邸）",
+        "caption": "幾何学的なオーダー壁面収納と無垢床が調和する大空間LDK（杉並区 Y様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-04-01",
+          "webp": "assets/images/works/case-04/01.webp",
+          "jpg": "assets/images/works/case-04/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "建築と一体で設計したオーダー壁面収納とウォールナット床のLDK",
+          "caption": "建築と一体で設計したオーダー壁面収納とウォールナット床のLDK"
+        },
+        {
+          "id": "case-04-02",
+          "webp": "assets/images/works/case-04/02.webp",
+          "jpg": "assets/images/works/case-04/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "温かな木目軒天と植栽が迎えるゆとりのガレージアプローチ",
+          "caption": "温かな木目軒天と植栽が迎えるゆとりのガレージアプローチ"
+        },
+        {
+          "id": "case-04-03",
+          "webp": "assets/images/works/case-04/03.webp",
+          "jpg": "assets/images/works/case-04/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "グレーの石目調アイランドキッチンと間接照明が美しい調理空間",
+          "caption": "グレーの石目調アイランドキッチンと間接照明が美しい調理空間"
+        },
+        {
+          "id": "case-04-04",
+          "webp": "assets/images/works/case-04/04.webp",
+          "jpg": "assets/images/works/case-04/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "軽快な黒スチール手摺と木踏板が光を通すスケルトン階段",
+          "caption": "軽快な黒スチール手摺と木踏板が光を通すスケルトン階段"
+        },
+        {
+          "id": "case-04-05",
+          "webp": "assets/images/works/case-04/05.webp",
+          "jpg": "assets/images/works/case-04/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "奥行きのある視線の抜けと自然光が心地よいリビングアプローチ",
+          "caption": "奥行きのある視線の抜けと自然光が心地よいリビングアプローチ"
+        },
+        {
+          "id": "case-04-06",
+          "webp": "assets/images/works/case-04/06.webp",
+          "jpg": "assets/images/works/case-04/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "天井のライン間接照明が静謐な陰影を描く廊下ディテール",
+          "caption": "天井のライン間接照明が静謐な陰影を描く廊下ディテール"
+        }
+      ]
+    },
+    "case-05": {
+      "id": "case-05",
+      "title": "明るく風通しの良い切妻屋根の家",
+      "cover": {
+        "webp": "assets/images/works/case-05/cover.webp",
+        "jpg": "assets/images/works/case-05/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "無垢オーク床とラタンチェアにやわらかな自然光が差し込むリビング（稲城市 Y様邸）",
+        "caption": "無垢オーク床とラタンチェアにやわらかな自然光が差し込むリビング（稲城市 Y様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-05-01",
+          "webp": "assets/images/works/case-05/01.webp",
+          "jpg": "assets/images/works/case-05/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "大開口レース越しに柔らかな光が広がる温もりのリビング",
+          "caption": "大開口レース越しに柔らかな光が広がる温もりのリビング"
+        },
+        {
+          "id": "case-05-02",
+          "webp": "assets/images/works/case-05/02.webp",
+          "jpg": "assets/images/works/case-05/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "青空に映える端正なグレー左官と切妻屋根の外観デザイン",
+          "caption": "青空に映える端正なグレー左官と切妻屋根の外観デザイン"
+        },
+        {
+          "id": "case-05-03",
+          "webp": "assets/images/works/case-05/03.webp",
+          "jpg": "assets/images/works/case-05/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "ハイサイドライトと植栽が清々しいミニマルな玄関土間",
+          "caption": "ハイサイドライトと植栽が清々しいミニマルな玄関土間"
+        },
+        {
+          "id": "case-05-04",
+          "webp": "assets/images/works/case-05/04.webp",
+          "jpg": "assets/images/works/case-05/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "白と無垢木で整えた見通しのよい腰壁キッチンとダイニング",
+          "caption": "白と無垢木で整えた見通しのよい腰壁キッチンとダイニング"
+        },
+        {
+          "id": "case-05-05",
+          "webp": "assets/images/works/case-05/05.webp",
+          "jpg": "assets/images/works/case-05/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "風が通り抜ける明るく清潔感あふれるダイニングキッチン全景",
+          "caption": "風が通り抜ける明るく清潔感あふれるダイニングキッチン全景"
+        },
+        {
+          "id": "case-05-06",
+          "webp": "assets/images/works/case-05/06.webp",
+          "jpg": "assets/images/works/case-05/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "無垢材キャビネットとタイルを組み合わせた造作洗面スペース",
+          "caption": "無垢材キャビネットとタイルを組み合わせた造作洗面スペース"
+        }
+      ]
+    },
+    "case-06": {
+      "id": "case-06",
+      "title": "角地を活かした開放感とプライバシーのある暮らし",
+      "cover": {
+        "webp": "assets/images/works/case-06/cover.webp",
+        "jpg": "assets/images/works/case-06/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "吹き抜け高窓と鉄骨階段が中庭の緑と光を切り取る東京ゼロエミ住宅（多摩市 T様邸）",
+        "caption": "吹き抜け高窓と鉄骨階段が中庭の緑と光を切り取る東京ゼロエミ住宅（多摩市 T様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-06-01",
+          "webp": "assets/images/works/case-06/01.webp",
+          "jpg": "assets/images/works/case-06/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "吹き抜け高窓と鉄骨階段が中庭の緑と光を切り取る東京ゼロエミ住宅（多摩市 T様邸）",
+          "caption": "吹き抜け高窓と鉄骨階段が中庭の緑と光を切り取る東京ゼロエミ住宅（多摩市 T様邸）"
+        },
+        {
+          "id": "case-06-02",
+          "webp": "assets/images/works/case-06/02.webp",
+          "jpg": "assets/images/works/case-06/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "繊細なスリット光とリブ木目軒天が品格を添える玄関ポーチ",
+          "caption": "繊細なスリット光とリブ木目軒天が品格を添える玄関ポーチ"
+        },
+        {
+          "id": "case-06-03",
+          "webp": "assets/images/works/case-06/03.webp",
+          "jpg": "assets/images/works/case-06/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "吹き抜け高窓から豊かな光が落ちる黒スチールのデザイン階段",
+          "caption": "吹き抜け高窓から豊かな光が落ちる黒スチールのデザイン階段"
+        },
+        {
+          "id": "case-06-04",
+          "webp": "assets/images/works/case-06/04.webp",
+          "jpg": "assets/images/works/case-06/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "周囲の視線を遮りつつ空へ開くプライベートウッドデッキテラス",
+          "caption": "周囲の視線を遮りつつ空へ開くプライベートウッドデッキテラス"
+        },
+        {
+          "id": "case-06-05",
+          "webp": "assets/images/works/case-06/05.webp",
+          "jpg": "assets/images/works/case-06/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "ガラス戸越しに奥行きを感じる落ち着いたダイニングテーブル空間",
+          "caption": "ガラス戸越しに奥行きを感じる落ち着いたダイニングテーブル空間"
+        },
+        {
+          "id": "case-06-06",
+          "webp": "assets/images/works/case-06/06.webp",
+          "jpg": "assets/images/works/case-06/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "ミニマルな黒のフラットキッチンが引き立つ調理・配膳空間",
+          "caption": "ミニマルな黒のフラットキッチンが引き立つ調理・配膳空間"
+        }
+      ]
+    },
+    "case-07": {
+      "id": "case-07",
+      "title": "開放的な空間が魅力のSE構法の家",
+      "cover": {
+        "webp": "assets/images/works/case-07/cover.webp",
+        "jpg": "assets/images/works/case-07/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "温かな板張り天井と大判スレートタイルが迎えるSE構法の静謐な玄関ギャラリー（世田谷区 O様邸）",
+        "caption": "温かな板張り天井と大判スレートタイルが迎えるSE構法の静謐な玄関ギャラリー（世田谷区 O様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-07-01",
+          "webp": "assets/images/works/case-07/01.webp",
+          "jpg": "assets/images/works/case-07/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "温かな板張り天井と大判スレートタイルが迎えるSE構法の静謐な玄関ギャラリー（世田谷区 O様邸）",
+          "caption": "温かな板張り天井と大判スレートタイルが迎えるSE構法の静謐な玄関ギャラリー（世田谷区 O様邸）"
+        },
+        {
+          "id": "case-07-02",
+          "webp": "assets/images/works/case-07/02.webp",
+          "jpg": "assets/images/works/case-07/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "無垢フローリングとダークグレータイルが端正に交わる異素材ディテール",
+          "caption": "無垢フローリングとダークグレータイルが端正に交わる異素材ディテール"
+        },
+        {
+          "id": "case-07-03",
+          "webp": "assets/images/works/case-07/03.webp",
+          "jpg": "assets/images/works/case-07/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "ステンレスのアイランドキッチンと光が差し込む開放的な調理スペース",
+          "caption": "ステンレスのアイランドキッチンと光が差し込む開放的な調理スペース"
+        },
+        {
+          "id": "case-07-04",
+          "webp": "assets/images/works/case-07/04.webp",
+          "jpg": "assets/images/works/case-07/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "落ち着いたグレータイル階段と木目軒天が品格を添えるアプローチ外観",
+          "caption": "落ち着いたグレータイル階段と木目軒天が品格を添えるアプローチ外観"
+        },
+        {
+          "id": "case-07-05",
+          "webp": "assets/images/works/case-07/05.webp",
+          "jpg": "assets/images/works/case-07/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "家族の蔵書が壁一面に収まる造作本棚と光あふれる吹き抜け廊下",
+          "caption": "家族の蔵書が壁一面に収まる造作本棚と光あふれる吹き抜け廊下"
+        },
+        {
+          "id": "case-07-06",
+          "webp": "assets/images/works/case-07/06.webp",
+          "jpg": "assets/images/works/case-07/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "SE構法が叶えた板張り勾配天井と1・2階をつなぐ開放的な吹き抜け大空間",
+          "caption": "SE構法が叶えた板張り勾配天井と1・2階をつなぐ開放的な吹き抜け大空間"
+        }
+      ]
+    },
+    "case-08": {
+      "id": "case-08",
+      "title": "SE構法で建てるビルトインガレージ・間口3mの狭小住宅",
+      "cover": {
+        "webp": "assets/images/works/case-08/cover.webp",
+        "jpg": "assets/images/works/case-08/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "間口3mの都心狭小地に光と奥行きを通すガラス間仕切りのダイニング（渋谷区 O様邸）",
+        "caption": "間口3mの都心狭小地に光と奥行きを通すガラス間仕切りのダイニング（渋谷区 O様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-08-01",
+          "webp": "assets/images/works/case-08/01.webp",
+          "jpg": "assets/images/works/case-08/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "間口3mの都心狭小地に光と奥行きを通すガラス間仕切りのダイニング（渋谷区 O様邸）",
+          "caption": "間口3mの都心狭小地に光と奥行きを通すガラス間仕切りのダイニング（渋谷区 O様邸）"
+        },
+        {
+          "id": "case-08-02",
+          "webp": "assets/images/works/case-08/02.webp",
+          "jpg": "assets/images/works/case-08/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "街並みに静かに映えるダークグレーの端正な狭小3階建て外観と木目軒天",
+          "caption": "街並みに静かに映えるダークグレーの端正な狭小3階建て外観と木目軒天"
+        },
+        {
+          "id": "case-08-03",
+          "webp": "assets/images/works/case-08/03.webp",
+          "jpg": "assets/images/works/case-08/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "高窓から自然光が柔らかく差し込む小上がり畳のくつろぎスペース",
+          "caption": "高窓から自然光が柔らかく差し込む小上がり畳のくつろぎスペース"
+        },
+        {
+          "id": "case-08-04",
+          "webp": "assets/images/works/case-08/04.webp",
+          "jpg": "assets/images/works/case-08/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "空間をすっきり見せるフルハイト建具とミニマルな玄関ホール納まり",
+          "caption": "空間をすっきり見せるフルハイト建具とミニマルな玄関ホール納まり"
+        },
+        {
+          "id": "case-08-05",
+          "webp": "assets/images/works/case-08/05.webp",
+          "jpg": "assets/images/works/case-08/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "マットブラックのキッチンと室内ガラス越しに光が抜ける調理空間",
+          "caption": "マットブラックのキッチンと室内ガラス越しに光が抜ける調理空間"
+        },
+        {
+          "id": "case-08-06",
+          "webp": "assets/images/works/case-08/06.webp",
+          "jpg": "assets/images/works/case-08/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "高窓の自然光を取り込む白基調のミニマルな造作洗面スペース",
+          "caption": "高窓の自然光を取り込む白基調のミニマルな造作洗面スペース"
+        }
+      ]
+    },
+    "case-09": {
+      "id": "case-09",
+      "title": "白で満たされたビルトインガレージのある家",
+      "cover": {
+        "webp": "assets/images/works/case-09/cover.webp",
+        "jpg": "assets/images/works/case-09/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "夕景のブルーアワーに照明が映える白のビルトインガレージハウス（練馬区 H様邸）",
+        "caption": "夕景のブルーアワーに照明が映える白のビルトインガレージハウス（練馬区 H様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-09-01",
+          "webp": "assets/images/works/case-09/01.webp",
+          "jpg": "assets/images/works/case-09/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "深い藍色の空に白い造形とガレージの温かな灯りが浮かぶ夕景外観",
+          "caption": "深い藍色の空に白い造形とガレージの温かな灯りが浮かぶ夕景外観"
+        },
+        {
+          "id": "case-09-02",
+          "webp": "assets/images/works/case-09/02.webp",
+          "jpg": "assets/images/works/case-09/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "夜の照明演出がホテルライクな空気を醸すガラス階段リビング",
+          "caption": "夜の照明演出がホテルライクな空気を醸すガラス階段リビング"
+        },
+        {
+          "id": "case-09-03",
+          "webp": "assets/images/works/case-09/03.webp",
+          "jpg": "assets/images/works/case-09/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "光沢と余白が美しい白基調のアイランドキッチンとダイニング",
+          "caption": "光沢と余白が美しい白基調のアイランドキッチンとダイニング"
+        },
+        {
+          "id": "case-09-04",
+          "webp": "assets/images/works/case-09/04.webp",
+          "jpg": "assets/images/works/case-09/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "ガラス手摺の階段越しに光が広がるギャラリーのようなLDK",
+          "caption": "ガラス手摺の階段越しに光が広がるギャラリーのようなLDK"
+        },
+        {
+          "id": "case-09-05",
+          "webp": "assets/images/works/case-09/05.webp",
+          "jpg": "assets/images/works/case-09/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "SE構法による大スパンと大開口が叶えた白で満たされたリビング",
+          "caption": "SE構法による大スパンと大開口が叶えた白で満たされたリビング"
+        },
+        {
+          "id": "case-09-06",
+          "webp": "assets/images/works/case-09/06.webp",
+          "jpg": "assets/images/works/case-09/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "丸型木枠ミラーと間接光がグレー塗り壁に映える造作手洗い",
+          "caption": "丸型木枠ミラーと間接光がグレー塗り壁に映える造作手洗い"
+        }
+      ]
+    },
+    "case-10": {
+      "id": "case-10",
+      "title": "9坪の土地に叶えた狭小3階建てルーフバルコニーのある家",
+      "cover": {
+        "webp": "assets/images/works/case-10/cover.webp",
+        "jpg": "assets/images/works/case-10/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "9坪の都心狭小地に設けた黒ガルバリウム切妻屋根のルーフバルコニー（世田谷区 I様邸）",
+        "caption": "9坪の都心狭小地に設けた黒ガルバリウム切妻屋根のルーフバルコニー（世田谷区 I様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-10-01",
+          "webp": "assets/images/works/case-10/01.webp",
+          "jpg": "assets/images/works/case-10/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "青空を独占するシャープな黒ガルバリウム屋根のルーフバルコニー",
+          "caption": "青空を独占するシャープな黒ガルバリウム屋根のルーフバルコニー"
+        },
+        {
+          "id": "case-10-02",
+          "webp": "assets/images/works/case-10/02.webp",
+          "jpg": "assets/images/works/case-10/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "濃紺の金属サイディングと白玄関ドアが端正な印象のファサード",
+          "caption": "濃紺の金属サイディングと白玄関ドアが端正な印象のファサード"
+        },
+        {
+          "id": "case-10-03",
+          "webp": "assets/images/works/case-10/03.webp",
+          "jpg": "assets/images/works/case-10/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "APS工法と高窓採光で9坪とは思えない広がりを得た居室空間",
+          "caption": "APS工法と高窓採光で9坪とは思えない広がりを得た居室空間"
+        },
+        {
+          "id": "case-10-04",
+          "webp": "assets/images/works/case-10/04.webp",
+          "jpg": "assets/images/works/case-10/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "白と無垢木で軽やかに仕上げた光が落ちるコンパクト階段",
+          "caption": "白と無垢木で軽やかに仕上げた光が落ちるコンパクト階段"
+        },
+        {
+          "id": "case-10-05",
+          "webp": "assets/images/works/case-10/05.webp",
+          "jpg": "assets/images/works/case-10/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "柔らかな光が満ちるモダンな琉球畳のくつろぎスペース",
+          "caption": "柔らかな光が満ちるモダンな琉球畳のくつろぎスペース"
+        },
+        {
+          "id": "case-10-06",
+          "webp": "assets/images/works/case-10/06.webp",
+          "jpg": "assets/images/works/case-10/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "グレージュのフルハイト建具が空間を広く見せる室内ディテール",
+          "caption": "グレージュのフルハイト建具が空間を広く見せる室内ディテール"
+        }
+      ]
+    },
+    "case-11": {
+      "id": "case-11",
+      "title": "広々ルーフバルコニーのある二世帯住宅",
+      "cover": {
+        "webp": "assets/images/works/case-11/cover.webp",
+        "jpg": "assets/images/works/case-11/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "空と緑を愉しむリゾート感あふれる広々ルーフバルコニー（豊島区 S様邸）",
+        "caption": "空と緑を愉しむリゾート感あふれる広々ルーフバルコニー（豊島区 S様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-11-01",
+          "webp": "assets/images/works/case-11/01.webp",
+          "jpg": "assets/images/works/case-11/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "アウトドアリビングとして家族が集う開放的なルーフバルコニー",
+          "caption": "アウトドアリビングとして家族が集う開放的なルーフバルコニー"
+        },
+        {
+          "id": "case-11-02",
+          "webp": "assets/images/works/case-11/02.webp",
+          "jpg": "assets/images/works/case-11/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "二世帯が心地よく集える吹き抜けと木目天井の大空間LDK",
+          "caption": "二世帯が心地よく集える吹き抜けと木目天井の大空間LDK"
+        },
+        {
+          "id": "case-11-03",
+          "webp": "assets/images/works/case-11/03.webp",
+          "jpg": "assets/images/works/case-11/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "ダークグレーの造作キッチンと下がり木目天井の重厚なコントラスト",
+          "caption": "ダークグレーの造作キッチンと下がり木目天井の重厚なコントラスト"
+        },
+        {
+          "id": "case-11-04",
+          "webp": "assets/images/works/case-11/04.webp",
+          "jpg": "assets/images/works/case-11/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "深いブルータイルがアクセントを添える上質なキッチンバックセット",
+          "caption": "深いブルータイルがアクセントを添える上質なキッチンバックセット"
+        },
+        {
+          "id": "case-11-05",
+          "webp": "assets/images/works/case-11/05.webp",
+          "jpg": "assets/images/works/case-11/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "都市の街並みに端正な輪郭を描く切妻モダンの二世帯住宅外観",
+          "caption": "都市の街並みに端正な輪郭を描く切妻モダンの二世帯住宅外観"
+        },
+        {
+          "id": "case-11-06",
+          "webp": "assets/images/works/case-11/06.webp",
+          "jpg": "assets/images/works/case-11/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "朝の支度もゆとりあるワイドミラーと間接光の造作洗面台",
+          "caption": "朝の支度もゆとりあるワイドミラーと間接光の造作洗面台"
+        }
+      ]
+    },
+    "case-12": {
+      "id": "case-12",
+      "title": "小さくても奥のある家",
+      "cover": {
+        "webp": "assets/images/works/case-12/cover.webp",
+        "jpg": "assets/images/works/case-12/cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "シナ合板の優しい天井と白い中庭の光が奥行きを生むLDK（杉並区 Y様邸）",
+        "caption": "シナ合板の優しい天井と白い中庭の光が奥行きを生むLDK（杉並区 Y様邸）"
+      },
+      "gallery": [
+        {
+          "id": "case-12-01",
+          "webp": "assets/images/works/case-12/01.webp",
+          "jpg": "assets/images/works/case-12/01.jpg",
+          "width": 1440,
+          "height": 960,
+          "alt": "中庭へ視線が抜けることで面積以上の広がりを感じるダイニング",
+          "caption": "中庭へ視線が抜けることで面積以上の広がりを感じるダイニング"
+        },
+        {
+          "id": "case-12-02",
+          "webp": "assets/images/works/case-12/02.webp",
+          "jpg": "assets/images/works/case-12/02.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "街から奥へと導く静かな土間アプローチと緑のパティオ",
+          "caption": "街から奥へと導く静かな土間アプローチと緑のパティオ"
+        },
+        {
+          "id": "case-12-03",
+          "webp": "assets/images/works/case-12/03.webp",
+          "jpg": "assets/images/works/case-12/03.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "温かな間接光に包まれた造作本棚と集中できる書斎カウンター",
+          "caption": "温かな間接光に包まれた造作本棚と集中できる書斎カウンター"
+        },
+        {
+          "id": "case-12-04",
+          "webp": "assets/images/works/case-12/04.webp",
+          "jpg": "assets/images/works/case-12/04.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "中庭の明るい光がリビング全体に柔らかく回るミニマル空間",
+          "caption": "中庭の明るい光がリビング全体に柔らかく回るミニマル空間"
+        },
+        {
+          "id": "case-12-05",
+          "webp": "assets/images/works/case-12/05.webp",
+          "jpg": "assets/images/works/case-12/05.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "丸テーブルと木目天井が穏やかな食卓を演出するダイニング",
+          "caption": "丸テーブルと木目天井が穏やかな食卓を演出するダイニング"
+        },
+        {
+          "id": "case-12-06",
+          "webp": "assets/images/works/case-12/06.webp",
+          "jpg": "assets/images/works/case-12/06.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "シンプルで使い心地のよい造作カウンターの洗面スペース",
+          "caption": "シンプルで使い心地のよい造作カウンターの洗面スペース"
+        }
+      ]
+    }
+  }
+}

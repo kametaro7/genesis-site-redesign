@@ -1,0 +1,110 @@
+{
+  "intro": {
+    "heading": "独立した10名の建築家と、回数無制限に対話する。",
+    "lead": "ジェネシスは社内規格に当てはめる設計を行いません。東京都知事登録の二級建築士事務所および施工管理体制として請負・現場・アフターの責任を一本化しながら、独立した外部建築家（一級建築士事務所中心）10名の中から、お客様の敷地条件と感性に最も合うパートナーをご提案します。",
+    "note": "初回ヒアリングから建築家が同席し、敷地調査・プラン提案・概算お見積りまでは無料で承ります。",
+    "count": 10
+  },
+  "architects": [
+    {
+      "id": "arch-01",
+      "name": "小倉 大助",
+      "name_en": "Daisuke Ogura",
+      "office": "株式会社 小倉建築計画工房",
+      "specialty_tags": ["変形地・旗竿地", "コスト最適化", "都市型住宅"],
+      "bio": "変形地・旗竿地・コストなど「どんな特徴もメリットに変える設計」を信念に、敷地固有のポテンシャルを最大限に引き出す家づくりを提案しています。",
+      "website": "https://oapaa.com/",
+      "instagram": "https://www.instagram.com/ogura_archi_planning_atelier/"
+    },
+    {
+      "id": "arch-02",
+      "name": "島田 弘一",
+      "name_en": "Koichi Shimada",
+      "office": "株式会社 プラス建築設計",
+      "specialty_tags": ["デザイン×コストバランス", "対話重視", "永く愛せる住まい"],
+      "bio": "お客様との深いコミュニケーションを大切にし、ライフスタイルや価値観を丁寧に紐解きながら、譲れないこだわりとコストバランスを両立した長く愛せる住まいを設計します。",
+      "website": "http://www.plus-architect.jp/",
+      "instagram": null
+    },
+    {
+      "id": "arch-03",
+      "name": "清水 崇之",
+      "name_en": "Takayuki Shimizu",
+      "office": "プラスティックスタジオ建築設計事務所",
+      "specialty_tags": ["シンプルモダン", "空間構成", "都市型建築"],
+      "bio": "都市の文脈と住み手の暮らし方をしなやかに読み解き、光と余白が響き合う洗練された住宅空間を手掛けています。",
+      "website": null,
+      "instagram": null
+    },
+    {
+      "id": "arch-04",
+      "name": "高橋 誠",
+      "name_en": "Makoto Takahashi",
+      "office": "株式会社 アトリエ・ジオ一級建築士事務所",
+      "specialty_tags": ["敷地特性の解読", "シンプル＆自由空間", "一級建築士"],
+      "bio": "「敷地の持つ地理的特性を読み、最良の形態を解く」をモットーに、採光・通風・視線のバランスが取れたシンプルで自由度の高い空間を提案しています。",
+      "website": "https://www.ateliergeo.jp/",
+      "instagram": null
+    },
+    {
+      "id": "arch-05",
+      "name": "田中 蘭",
+      "name_en": "Ran Tanaka",
+      "office": "株式会社 memo一級建築士事務所",
+      "specialty_tags": ["ペットと暮らす家", "素材・造作", "一級建築士"],
+      "bio": "動物と一緒に心地よく暮らす家づくりをはじめ、ご家族みんなの「好き」を丁寧にかたちにするアイデア豊かな空間設計を得意としています。",
+      "website": "https://memoinc.jp/",
+      "instagram": "https://www.instagram.com/ran_pyon"
+    },
+    {
+      "id": "arch-06",
+      "name": "平野 淳也",
+      "name_en": "Junya Hirano",
+      "office": "株式会社 ai level 一級建築士事務所",
+      "specialty_tags": ["提案力と伴走力", "光と動線設計", "一級建築士"],
+      "bio": "建築的な提案力はもちろん、長い家づくりを共に歩むパートナーとしての誠実な対話を重視し、住み手の本質的なニーズに応える住まいを設計しています。",
+      "website": "https://ailevel.jp/",
+      "instagram": "https://www.instagram.com/ailevel.jp/"
+    },
+    {
+      "id": "arch-07",
+      "name": "松浦 荘太",
+      "name_en": "Sota Matsuura",
+      "office": "松浦荘太建築設計事務所",
+      "specialty_tags": ["街並み・外構との連続性", "広がりのある空間", "中庭・借景"],
+      "bio": "住まいの内側だけでなく、敷地や近隣環境を含めた視点を取り込むことで、日々の暮らしに豊かな広がりが生まれる建築を目指しています。",
+      "website": "https://www.mstarchi.com/",
+      "instagram": null
+    },
+    {
+      "id": "arch-08",
+      "name": "松盛 真衣",
+      "name_en": "Mai Matsumori",
+      "office": "一級建築士事務所 松盛真衣建築設計事務所",
+      "specialty_tags": ["余白のある空間", "素材美・ミニマル", "一級建築士"],
+      "bio": "シンプルで美しく、暮らしが重なることで完成していく余白のある空間づくりを目指し、お施主様それぞれの価値観とライフスタイルに寄り添った設計を行います。",
+      "website": "https://maimatsumori.studio.site/",
+      "instagram": null
+    },
+    {
+      "id": "arch-09",
+      "name": "村上 言明",
+      "name_en": "Kotoaki Murakami",
+      "office": "GEN設計工房一級建築士事務所",
+      "specialty_tags": ["構造安全性", "パッシブ・四季の快適性", "一級建築士"],
+      "bio": "ひとつ屋根の下に住まう家族の安全を確かな構造で守りながら、四季を通じて心地よく暮らせる「住む人が主役となる住まい」を追求しています。",
+      "website": "https://www.genarchitects.com/",
+      "instagram": null
+    },
+    {
+      "id": "arch-10",
+      "name": "龍光寺 眞人",
+      "name_en": "Masato Ryukoji",
+      "office": "龍光寺建築設計一級建築士事務所",
+      "specialty_tags": ["都市型自由設計", "構造と意匠の調和", "一級建築士"],
+      "bio": "一級建築士としての確かな技術的裏付けと静かな造形美を掛け合わせ、東京の限られた敷地条件の中でも伸びやかに暮らせる注文住宅を手掛けています。",
+      "website": null,
+      "instagram": null
+    }
+  ]
+}

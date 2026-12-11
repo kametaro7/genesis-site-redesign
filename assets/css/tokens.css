@@ -1,0 +1,105 @@
+/* ==========================================================================
+   GENESIS — Kichijoji Architectural Design System Tokens
+   Strict 5-Color Editorial Palette & Lightweight Native+Latin Typography
+   ========================================================================== */
+
+:root {
+  /* 1. Strict 5-Color Kichijoji Architectural Palette */
+  --color-base: #F7F5F0;            /* Plaster / Washi warm white (page ground) */
+  --color-card: #FFFFFF;            /* Clean architectural paper surface */
+  --color-ink: #1E1D1B;             /* Soft sumi charcoal (primary ink & dark footer) */
+  --color-muted: #5B5751;           /* Warm stone gray (>=5.68:1 on #EAE5DC, >=6.7:1 on #F7F5F0) */
+  --color-surface: #EAE5DC;         /* Mortar / linen tint (secondary section ground) */
+  --color-border: #DDD7CC;          /* Hairline 1px architectural rule */
+  --color-accent: #9A7B4F;          /* Burnished brass (sparingly for rules, tags, accents) */
+  --color-accent-ink: #765B35;      /* Deep brass for high-contrast small text on light (>=5.5:1) */
+
+  /* Derived transparent & dark-surface tokens (strictly within the 5-color family) */
+  --color-ink-rgb: 30, 29, 27;
+  --color-base-rgb: 247, 245, 240;
+  --color-accent-rgb: 154, 123, 79;
+  --color-header-frosted: rgba(247, 245, 240, 0.95);
+  --color-dark-bg: #1E1D1B;
+  --color-dark-surface: #272522;
+  --color-dark-border: rgba(247, 245, 240, 0.14);
+  --color-dark-ink: #F7F5F0;
+  --color-dark-muted: #B6B0A6;      /* >=7.2:1 on #1E1D1B */
+  --color-dark-accent: #C0A276;     /* Burnished brass lightened for dark surfaces (>=6.4:1) */
+  --color-scrim-top: linear-gradient(180deg, rgba(20, 19, 17, 0.68) 0%, rgba(20, 19, 17, 0.28) 55%, rgba(20, 19, 17, 0) 100%);
+  --color-scrim-bottom: linear-gradient(0deg, rgba(20, 19, 17, 0.86) 0%, rgba(20, 19, 17, 0.60) 44%, rgba(20, 19, 17, 0.26) 76%, rgba(20, 19, 17, 0) 100%);
+  --color-error: #8C3B2B;           /* Restrained architectural clay, strictly for form validation */
+  --color-error-bg: #F6ECE9;
+
+  /* 2. Typography — Lightweight Latin Serif + 0KB Native OS Japanese */
+  --font-en: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-mincho: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "Hiragino Mincho Pro", "BIZ UDPMincho", Georgia, serif;
+  --font-gothic: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "YuGothic", "BIZ UDPGothic", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* Type Scale (fluid & editorial) */
+  --text-xs: 0.75rem;               /* 12px */
+  --text-sm: 0.875rem;              /* 14px */
+  --text-base: 0.9375rem;           /* 15px — crisp Japanese editorial body */
+  --text-md: 1.0625rem;             /* 17px */
+  --text-lg: clamp(1.125rem, 1.4vw, 1.3125rem);
+  --text-xl: clamp(1.375rem, 2.2vw, 1.75rem);
+  --text-2xl: clamp(1.75rem, 3vw, 2.375rem);
+  --text-3xl: clamp(2.125rem, 4.2vw, 3.25rem);
+  --text-en-eyebrow: 0.8125rem;     /* 13px Cormorant uppercase */
+  --text-en-display: clamp(2.25rem, 5vw, 4rem);
+
+  /* Letter Spacing & Line Heights */
+  --tracking-tight: 0.02em;
+  --tracking-jp: 0.05em;
+  --tracking-heading: 0.09em;
+  --tracking-en: 0.2em;
+  --leading-tight: 1.3;
+  --leading-heading: 1.5;
+  --leading-body: 1.9;
+  --leading-loose: 2.05;
+
+  /* 3. Architectural Spacing & Layout Grid */
+  --container-max: 1280px;
+  --container-narrow: 920px;
+  --container-prose: 720px;
+  --gutter: clamp(20px, 4.5vw, 56px);
+  --section-py: clamp(72px, 9.5vw, 136px);
+  --section-py-sm: clamp(32px, 4.2vw, 56px);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  /* 4. Surfaces, Hairlines & Motion */
+  --header-h: 72px;
+  --header-h-sp: 64px;
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --hairline: 1px solid var(--color-border);
+  --hairline-dark: 1px solid var(--color-dark-border);
+  --hairline-brass: 1px solid var(--color-accent);
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-base: 420ms;
+  --duration-slow: 820ms;
+
+  /* Layering (z-index architecture) */
+  --z-base: 1;
+  --z-header: 100;
+  --z-sticky: 120;
+  --z-cookie: 130;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-lightbox: 350;
+
+  /* Runtime offset updated by JS when cookie bar is visible */
+  --cookie-offset: 0px;
+}

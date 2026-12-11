@@ -1,0 +1,181 @@
+{
+  "site_url": "https://www.genesis-ltd.co.jp",
+  "company": {
+    "name": "株式会社ジェネシス",
+    "name_short": "ジェネシス",
+    "name_en": "Genesis Co., Ltd.",
+    "tagline_ja": "東京・吉祥寺で、建築家とつくる高性能な注文住宅",
+    "tagline_en": "ARCHITECTURAL CUSTOM HOMES — KICHIJOJI",
+    "representative": "平山 誠",
+    "founded": "2007年2月（平成19年2月）",
+    "founded_year": 2007,
+    "anniversary_note": "2027年2月 創業20周年",
+    "capital": "2,000万円",
+    "employees_count": 16,
+    "postal_code": "180-0004",
+    "address": "東京都武蔵野市吉祥寺本町3-9-14",
+    "access": "JR中央線・京王井の頭線「吉祥寺駅」北口より徒歩約10分（駐車場あり・要事前連絡）",
+    "map_query": "東京都武蔵野市吉祥寺本町3-9-14 株式会社ジェネシス",
+    "tel": "0422-21-1835",
+    "tel_href": "tel:0422-21-1835",
+    "fax": "0422-21-1777",
+    "hours": "9:00〜18:00（定休日：火・水・祝日）",
+    "hours_short": "9:00〜18:00",
+    "holidays": "火曜日・水曜日・祝日",
+    "holidays_short": "火・水・祝日定休",
+    "licenses_short": "一般建設業 東京都知事許可（般-6）第132653号 ／ 二級建築士事務所 東京都知事登録 第14954号 ／ 宅地建物取引業 東京都知事（5）第86271号",
+    "holidays_days_of_week": [2, 3],
+    "service_area_short": "武蔵野市・三鷹市・杉並区・練馬区・世田谷区ほか東京都全域（埼玉・神奈川の一部）",
+    "service_area_detail": "吉祥寺スタジオを拠点に、武蔵野市・三鷹市・杉並区・練馬区・中野区・世田谷区などの城西・多摩エリアを中心に東京都全域、および埼玉県・神奈川県の一部エリアで施工を承っております。建築予定地が対応可能か迷われる場合もお気軽にご相談ください。",
+    "service_area_groups": [
+      {
+        "region": "重点エリア（吉祥寺スタジオより車で約30〜45分）",
+        "areas": ["武蔵野市", "三鷹市", "杉並区", "練馬区", "中野区", "世田谷区", "西東京市", "小金井市", "調布市", "小平市"]
+      },
+      {
+        "region": "東京都内・近郊対応エリア",
+        "areas": ["東京23区全域", "多摩地域全般（立川市・府中市・稲城市・多摩市・国分寺市・国立市・八王子市 等）", "埼玉県・神奈川県の隣接エリア"]
+      }
+    ],
+    "business_lines": [
+      "建築事業（注文住宅・建築家協働住宅・法人請負建築・リノベーション／リフォーム）",
+      "戸建分譲事業（Laesta）",
+      "不動産事業（売買・賃貸・仲介）",
+      "ファイナンシャルプランニング（FP）事業"
+    ],
+    "licenses": [
+      "一般建設業 東京都知事許可（般-6）第132653号",
+      "宅地建物取引業 東京都知事（5）第86271号",
+      "二級建築士事務所 東京都知事登録 第14954号"
+    ],
+    "registrations": [
+      "SE構法登録施工店",
+      "LIXIL スーパーウォール工法加盟店",
+      "日本住宅保証検査機構（JIO）登録事業者",
+      "ジャパンホームシールド（JHS）登録事業者",
+      "社団法人 全国宅地建物取引業協会／保証協会",
+      "社団法人 武蔵野法人会",
+      "LIXIL リフォームネット登録店／パナソニック 住まいパートナーズ登録店"
+    ],
+    "qualifications": [
+      { "label": "二級建築士", "count": "2名" },
+      { "label": "一級施工管理技士", "count": "1名" },
+      { "label": "二級施工管理技士", "count": "1名" },
+      { "label": "宅地建物取引士", "count": "4名" },
+      { "label": "二級ファイナンシャルプランニング技能士", "count": "1名" },
+      { "label": "福祉住環境コーディネーター2級", "count": "1名" },
+      { "label": "測量士補", "count": "1名" }
+    ],
+    "banks": [
+      "三菱UFJ銀行 吉祥寺支店・吉祥寺駅前支店",
+      "三井住友銀行 吉祥寺支店",
+      "みずほ銀行 三鷹支店",
+      "多摩信用金庫 武蔵野支店",
+      "青梅信用金庫 小金井支店"
+    ],
+    "group_parent": {
+      "name": "株式会社福屋ホールディングス",
+      "note": "2021年2月より福屋ホールディングスグループ（100%グループ会社）として強固な財務・事業基盤のもと運営しています。"
+    },
+    "stats": {
+      "founded_year": "2007",
+      "years_label": "創業20年（2027年2月）",
+      "works_count": "190+",
+      "handover_reports_count": 299,
+      "active_reports_count": 52,
+      "owner_voices_count": 57,
+      "partner_architects_count": 10,
+      "tokyo_fukuya_branches_count": 10,
+      "core_budget_range": "3,000万〜5,000万円台",
+      "body_price_range": "1,865万〜3,094万円",
+      "latest_award": "LIXILメンバーズコンテスト2025 グッドリビング賞受賞"
+    }
+  },
+  "fukuya_branches": {
+    "company_name": "株式会社福屋不動産販売",
+    "nationwide_note": "全国7都道府県に90店舗以上の直営店舗を展開するFUKUYAグループの中核不動産会社",
+    "total_tokyo": 10,
+    "tokyo_23": [
+      { "branch": "荻窪店", "area": "杉並区" },
+      { "branch": "石神井公園店", "area": "練馬区" },
+      { "branch": "赤羽店", "area": "北区" },
+      { "branch": "錦糸町店", "area": "墨田区" },
+      { "branch": "北千住店", "area": "足立区" }
+    ],
+    "tokyo_tama": [
+      { "branch": "吉祥寺店", "area": "武蔵野市" },
+      { "branch": "立川店", "area": "立川市" },
+      { "branch": "調布店", "area": "調布市" },
+      { "branch": "府中店", "area": "府中市" },
+      { "branch": "八王子店", "area": "八王子市" }
+    ],
+    "benefit_title": "FUKUYAグループ連携による仲介手数料優遇制度",
+    "benefit_conditions": [
+      "福屋不動産販売を通じて土地をご購入いただき、ジェネシスにて新築注文住宅の工事請負契約を締結される個人名義のお客様が対象です。",
+      "土地売買契約（仲介契約）の完了後にお申し出いただいた場合は適用対象外となりますので、土地探しの初期段階よりご相談ください。",
+      "割引率・適用条件の詳細は個別相談会にてご案内いたします（諸条件により予告なく変更となる場合があります）。"
+    ]
+  },
+  "sns": {
+    "instagram": "https://www.instagram.com/genesis_kichijoji/",
+    "youtube": "https://www.youtube.com/@genesis_kichijoji",
+    "pinterest": "https://www.pinterest.jp/genesis_kichijoji/",
+    "line": "https://line.me/R/ti/p/%40mkl7580q",
+    "line_id": "@mkl7580q",
+    "suumo": "https://suumo.jp/chumon/koumuten/rn_genesisltd/",
+    "laesta": "https://www.laesta.jp/"
+  },
+  "navigation": {
+    "primary": [
+      { "label": "施工事例", "label_en": "WORKS", "href": "works/index.html" },
+      { "label": "家づくり・建築家", "label_en": "CONCEPT", "href": "concept/index.html" },
+      { "label": "性能・保証", "label_en": "PERFORMANCE", "href": "performance/index.html" },
+      { "label": "土地探し", "label_en": "LAND", "href": "land/index.html" },
+      { "label": "見学会・相談会", "label_en": "EVENTS", "href": "events/index.html" },
+      { "label": "会社案内・声", "label_en": "ABOUT", "href": "company/index.html" }
+    ],
+    "cta": {
+      "catalog": { "label": "資料請求", "sub": "実例集・費用ガイド", "href": "contact/index.html#catalog" },
+      "consult": { "label": "無料相談", "sub": "吉祥寺・オンライン", "href": "events/index.html#reserve" },
+      "line": { "label": "LINE相談", "sub": "PDF進呈", "href": "contact/index.html#line" }
+    },
+    "footer_groups": [
+      {
+        "title": "建築を知る",
+        "links": [
+          { "label": "施工事例一覧", "href": "works/index.html" },
+          { "label": "家づくり・建築家", "href": "concept/index.html" },
+          { "label": "性能・4工法・保証", "href": "performance/index.html" },
+          { "label": "FUKUYA連携 土地探し", "href": "land/index.html" },
+          { "label": "デジタルコンセプトブック", "href": "concept-book/index.html" }
+        ]
+      },
+      {
+        "title": "体感する・相談する",
+        "links": [
+          { "label": "見学会・個別相談会", "href": "events/index.html" },
+          { "label": "お客様の声・現場の記録", "href": "voices/index.html" },
+          { "label": "資料請求・お問い合わせ", "href": "contact/index.html" },
+          { "label": "公式LINEでのご相談", "href": "contact/index.html#line" }
+        ]
+      },
+      {
+        "title": "企業情報・その他",
+        "links": [
+          { "label": "会社概要・スタッフ紹介", "href": "company/index.html" },
+          { "label": "よくあるご質問（FAQ）", "href": "company/index.html#faq" },
+          { "label": "ブランド・撮影ガイドライン", "href": "brand-kit/index.html" },
+          { "label": "リフォーム・法人・設計事務所様のお問い合わせ", "href": "contact/index.html#inquiry" }
+        ]
+      }
+    ]
+  },
+  "seo_defaults": {
+    "site_title": "東京・吉祥寺の建築家注文住宅｜株式会社ジェネシス",
+    "title_suffix": "｜株式会社ジェネシス（東京・吉祥寺の注文住宅）",
+    "description": "東京・吉祥寺を拠点に、独立建築家10名との回数無制限の対話と4工法・全棟構造計算・気密測定、FUKUYAグループの土地探し連携で総額3,000万〜5,000万円台の自由設計注文住宅を届ける工務店ジェネシス。",
+    "og_image": "assets/logo/ogp-default.jpg",
+    "locale": "ja_JP",
+    "canonical_base": "https://www.genesis-ltd.co.jp/"
+  }
+}

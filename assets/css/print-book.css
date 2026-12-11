@@ -1,0 +1,108 @@
+/* ==========================================================================
+   GENESIS — Digital Concept Book Print-to-PDF Stylesheet
+   Clean Architectural Magazine Layout for Save-as-PDF / Print
+   ========================================================================== */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm 15mm;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #1E1D1B !important;
+    font-size: 9.5pt !important;
+    line-height: 1.65 !important;
+  }
+
+  body:not(.has-hero) main {
+    padding-top: 0 !important;
+  }
+
+  /* Hide interactive site chrome during PDF export */
+  .site-header,
+  .mobile-drawer,
+  .site-footer,
+  .sticky-cta,
+  .cookie-bar,
+  .book-nav,
+  .no-print,
+  .skip-link,
+  .toast {
+    display: none !important;
+  }
+
+  .container {
+    max-width: 100% !important;
+    padding-inline: 0 !important;
+  }
+
+  .section {
+    padding-block: 0 !important;
+  }
+
+  .book-spread {
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #FFFFFF !important;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .book-spread:last-of-type {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .book-cover {
+    min-height: 252mm;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid #DDD7CC !important;
+    padding: 16mm !important;
+  }
+
+  img {
+    max-height: 95mm;
+    object-fit: cover;
+    break-inside: avoid;
+  }
+
+  .card,
+  .cost-box,
+  .spec-table-wrap,
+  .compare-table-wrap,
+  .editorial-callout,
+  .zoning-svg {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .spec-table,
+  .compare-table {
+    min-width: 0 !important;
+    font-size: 8.5pt !important;
+  }
+
+  .spec-table th,
+  .spec-table td,
+  .compare-table th,
+  .compare-table td {
+    padding: 6px 8px !important;
+  }
+
+  a[href]::after {
+    content: none !important;
+  }
+}
